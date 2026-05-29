@@ -19,7 +19,7 @@ WeeDetect est un prototype permettant de limiter l’accès à des appareils mul
 - Impression 3D
 
 ## Rapport
-Le rapport complet du projet est disponible dans le dépôt.
+- `WeeDetect.pdf` : rapport complet du projet.
 
 ## Auteurs
 - Turatsinze Dany Wivine
